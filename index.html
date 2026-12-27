@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="application-name" content="练与吃">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <script>if(!/^https?:$/.test(location.protocol)){var m=document.querySelector('link[rel="manifest"]');if(m)m.remove();}</script>
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <meta name="theme-color" content="#174D3F">
+  <meta name="color-scheme" content="light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="练与吃">
+  <meta name="description" content="练与吃：低预算增肌期的饮食、徒手与书包训练、跑步和体重趋势记录。所有数据保存在本机浏览器。">
+  <title>练与吃 · 吃够、练好、看见变化</title>
+
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <header class="topbar">
+      <button class="brand-btn" type="button" data-action="brand-home" aria-label="练与吃，回到今天">
+        <span class="brand-logo" id="brandLogo" aria-hidden="true"></span>
+        <span class="brand-copy">
+          <span class="brand-name">练与吃</span>
+          <span class="brand-sub">好好吃 · 慢慢练</span>
+        </span>
+      </button>
+      <button class="top-settings" type="button" data-action="open-settings" aria-label="打开设置">
+        <span id="settingsIcon" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <div id="storageBanner" aria-live="polite"></div>
+    <div id="pwaStatusHost" aria-live="polite"></div>
+    <main class="main-content" id="appMain" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="主导航">
+      <button class="nav-item" type="button" data-tab="today" aria-label="今天">
+        <span class="nav-icon" data-nav-icon="today" aria-hidden="true"></span>
+        <span>今天</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="diet" aria-label="饮食">
+        <span class="nav-icon" data-nav-icon="diet" aria-hidden="true"></span>
+        <span>饮食</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="training" aria-label="训练">
+        <span class="nav-icon" data-nav-icon="training" aria-hidden="true"></span>
+        <span>训练</span>
+      </button>
+      <button class="nav-item" type="button" data-tab="trends" aria-label="趋势">
+        <span class="nav-icon" data-nav-icon="trends" aria-hidden="true"></span>
+        <span>趋势</span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+  <noscript>
+    <div style="max-width:480px;margin:24px auto;padding:20px;background:#fff;border-radius:16px;color:#172720;font-family:sans-serif;">
+      练与吃需要启用 JavaScript 才能记录饮食、训练与体重。请在浏览器设置中允许此页面运行脚本后重新打开。
+    </div>
+  </noscript>
+
+  <script src="./app.js" defer></script>
+  <script src="./pwa.js" defer></script>
+
+</html>

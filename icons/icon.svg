@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="练与吃：一碗饭和一株金色新芽">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27705C"/><stop offset="1" stop-color="#0F3D32"/></linearGradient>
+    <radialGradient id="halo" cx=".48" cy=".56" r=".48"><stop offset="0" stop-color="#2A7863" stop-opacity=".4"/><stop offset="1" stop-color="#2A7863" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCF6E8"/><stop offset="1" stop-color="#EBD8AE"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFAEE"/><stop offset="1" stop-color="#F4E7CB"/></linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D28B"/><stop offset="1" stop-color="#E2A645"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="115.2" fill="url(#bg)"/>
+  <circle cx="246" cy="287" r="246" fill="url(#halo)"/>
+  <g>
+    <rect x="200.7" y="408.06" width="110.59" height="23.55" rx="11.26" fill="#E5CFA4"/>
+    <path d="M 104.96 280.58 C 109.06 367.62 167.42 419.84 256 419.84  C 344.58 419.84 402.94 367.62 407.04 280.58 Z" fill="url(#bowl)"/>
+    <rect x="89.6" y="252.42" width="332.8" height="38.91" rx="18.43" fill="url(#rim)"/>
+    <path d="M 263.68 268.8 C 250.88 204.8 291.84 153.6 368.64 135.68  C 364.54 207.36 325.12 253.44 263.68 268.8 Z" fill="url(#leaf)"/>
+    <path d="M 269.82 256.51 C 283.14 217.09 312.32 178.69 352.77 148.99" fill="none" stroke="#CE933B" stroke-width="5.4" stroke-linecap="round"/>
+  </g>
+</svg>

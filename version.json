@@ -1,0 +1,16 @@
+{
+  "app": "练与吃",
+  "buildId": "v5661872f2090",
+  "files": [
+    "index.html",
+    "styles.css",
+    "app.js",
+    "pwa.js",
+    "manifest.webmanifest",
+    "icons/icon.svg",
+    "icons/icon-192.png",
+    "icons/icon-512.png",
+    "icons/icon-maskable-192.png",
+    "icons/icon-maskable-512.png"
+  ]
+}
